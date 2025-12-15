@@ -50,22 +50,17 @@ const App: React.FC = () => {
       <header className="bg-white border-b border-slate-200 sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
-            <div 
-              className="flex items-center cursor-pointer gap-2" 
+            <div
+              className="flex items-center cursor-pointer"
               onClick={() => setCurrentPage(user ? 'dashboard' : 'landing')}
             >
-              <div className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
-                <BookOpen className="h-5 w-5 text-white" />
-              </div>
-              <span className="font-bold text-xl text-slate-900">StudyFlow AI</span>
+              <span className="font-bold text-xl text-slate-900">StudyFlow</span>
             </div>
 
             {/* Desktop Nav */}
             <div className="hidden md:flex items-center space-x-4">
               {!user ? (
                 <>
-                  <Button variant="ghost" onClick={() => setCurrentPage('landing')}>Features</Button>
-                  <Button variant="ghost" onClick={() => setCurrentPage('landing')}>Pricing</Button>
                   <Button variant="secondary" onClick={() => setCurrentPage('login')}>Log In</Button>
                   <Button variant="primary" onClick={() => setCurrentPage('signup')}>Sign Up for Free</Button>
                 </>
@@ -99,7 +94,6 @@ const App: React.FC = () => {
           <div className="md:hidden bg-white border-b border-slate-200 p-4 space-y-2 shadow-lg">
             {!user ? (
               <>
-                <Button fullWidth variant="ghost" onClick={() => { setCurrentPage('landing'); setIsMobileMenuOpen(false); }}>Features</Button>
                 <Button fullWidth variant="secondary" onClick={() => { setCurrentPage('login'); setIsMobileMenuOpen(false); }}>Log In</Button>
                 <Button fullWidth variant="primary" onClick={() => { setCurrentPage('signup'); setIsMobileMenuOpen(false); }}>Sign Up</Button>
               </>
@@ -123,7 +117,7 @@ const App: React.FC = () => {
       {!isAuthPage && (
         <footer className="bg-white border-t border-slate-200 py-8">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-slate-500 text-sm">
-            <p>&copy; 2024 StudyFlow AI. All rights reserved.</p>
+            <p>&copy; 2024 StudyFlow. All rights reserved.</p>
             <div className="mt-4 space-x-4">
               <a href="#" className="hover:text-slate-900">Privacy Policy</a>
               <a href="#" className="hover:text-slate-900">Terms of Service</a>
